@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-07T13:47Z",
+ "updatedAt": "2026-12-07T20:11Z",
  "since": "2026-11-16",
  "sources": {
   "uk-fts": {
    "ok": true,
    "found": 0,
-   "at": "2026-12-07T13:47Z",
-   "secs": 10
+   "at": "2026-12-07T20:11Z",
+   "secs": 8
   },
   "uk-cf": {
    "ok": true,
@@ -24,9 +24,9 @@
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-07T13:47Z",
-   "found": 0,
-   "secs": 423
+   "at": "2026-12-07T20:11Z",
+   "found": 1,
+   "secs": 445
   },
   "co-secop": {
    "ok": true,
@@ -49,13 +49,13 @@
   "es-place": {
    "ok": true,
    "found": 4,
-   "at": "2026-12-07T13:47Z",
-   "secs": 157
+   "at": "2026-12-07T20:11Z",
+   "secs": 112
   }
  },
  "state": {
   "br-pncp": {
-   "next_page": 291
+   "next_page": 306
   },
   "es-place": {
    "done_to": "2026-11-30"
@@ -717,6 +717,21 @@
    "type": "tender",
    "text": "Id licitación: 04101/2026/148-SEROB; Órgano de Contratación: Concejalía Delegada de Contratación del Ajuntament de València; Importe: 23641.9 EUR; Estado: EV",
    "seen": "2026-11-30T04:34Z"
+  },
+  {
+   "src": "br-pncp",
+   "id": "br-pncp:88771001000180-1-000386/2026",
+   "date": "2026-11-26",
+   "title": "aquisiÃ§Ã£o de bicicletas elÃ©tricas destinadas aos Agentes ComunitÃ¡rios de SaÃºde.",
+   "url": "https://pncp.gov.br/app/editais/88771001000180/2026/386",
+   "buyer": "MUNICIPIO DE TRAMANDAI",
+   "cc": "BRA",
+   "place": "Tramandaí, RS",
+   "value": 184800.0,
+   "cur": "BRL",
+   "deadline": "2026-12-11",
+   "type": "tender",
+   "seen": "2026-12-07T20:11Z"
   },
   {
    "src": "uk-fts",
