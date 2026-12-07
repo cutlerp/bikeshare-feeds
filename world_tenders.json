@@ -1,67 +1,92 @@
 {
- "updatedAt": "2026-12-06T15:57Z",
- "since": "2026-11-15",
+ "updatedAt": "2026-12-07T13:47Z",
+ "since": "2026-11-16",
  "sources": {
   "uk-fts": {
    "ok": true,
    "found": 0,
-   "at": "2026-12-06T15:57Z",
-   "secs": 8
+   "at": "2026-12-07T13:47Z",
+   "secs": 10
   },
   "uk-cf": {
    "ok": true,
    "found": 2,
-   "at": "2026-12-02T12:52Z",
-   "secs": 30
+   "at": "2026-12-07T13:47Z",
+   "secs": 29
   },
   "ca-seao": {
    "ok": true,
-   "found": 7,
-   "at": "2026-12-02T12:52Z",
-   "secs": 9
+   "found": 8,
+   "at": "2026-12-07T13:47Z",
+   "secs": 10
   },
   "br-pncp": {
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-06T15:57Z",
+   "at": "2026-12-07T13:47Z",
    "found": 0,
-   "secs": 446
+   "secs": 423
   },
   "co-secop": {
    "ok": true,
-   "found": 3,
-   "at": "2026-12-02T12:52Z",
-   "secs": 13
+   "found": 4,
+   "at": "2026-12-07T13:47Z",
+   "secs": 9
   },
   "fr-boamp": {
    "ok": true,
-   "found": 10,
-   "at": "2026-12-02T12:52Z",
-   "secs": 14
+   "found": 9,
+   "at": "2026-12-07T13:47Z",
+   "secs": 13
   },
   "de-doe": {
-   "ok": true,
-   "found": 31,
-   "at": "2026-12-02T12:52Z",
-   "secs": 18
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno 110] Connection timed out>",
+   "at": "2026-12-07T13:47Z",
+   "found": 0
   },
   "es-place": {
    "ok": true,
    "found": 4,
-   "at": "2026-12-06T15:57Z",
-   "secs": 99
+   "at": "2026-12-07T13:47Z",
+   "secs": 157
   }
  },
  "state": {
   "br-pncp": {
-   "next_page": 278
+   "next_page": 291
   },
   "es-place": {
    "done_to": "2026-11-30"
   }
  },
  "notices": [
+  {
+   "src": "fr-boamp",
+   "id": "fr-boamp:26-117504",
+   "date": "2026-12-06",
+   "title": "Marché de maîtrise d’œuvre pour l’aménagement d’une coque souterraine de l’arrière gare de Noisy-champs en parking vélo",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117504",
+   "buyer": "Société des grands projets",
+   "cc": "FRA",
+   "type": "tender",
+   "place": "75, 77, 78, 91, 92, 93, 95, 94",
+   "seen": "2026-12-07T13:47Z"
+  },
+  {
+   "src": "fr-boamp",
+   "id": "fr-boamp:26-116960",
+   "date": "2026-12-04",
+   "title": "Fourniture et/ou pose et/ou dépose de mobilier d'accroche Vélo",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116960",
+   "buyer": "CIVIS",
+   "cc": "FRA",
+   "deadline": "2027-02-02",
+   "type": "tender",
+   "place": "974",
+   "seen": "2026-12-07T13:47Z"
+  },
   {
    "src": "uk-fts",
    "id": "uk-fts:ocds-h6vhtk-07ca80",
@@ -104,6 +129,32 @@
    "type": "award",
    "text": "This tender was run for the provision of fitness equipment. The tender was split into the following Lots: Lot 1 - Treadmills Lot 2 - Rowing Machines Lot 3 - Upright Exercise Bikes Lot 4 - Floor Mounted Ski Machine Lot 5 - Air Bikes Lot 6 - Strength Equipment Lot 7 - Ancillary Equipment Suppliers wer",
    "seen": "2026-12-04T06:44Z"
+  },
+  {
+   "src": "ca-seao",
+   "id": "ca-seao:ocds-ec9k95-20182603",
+   "date": "2026-12-03",
+   "title": "Abri vélos",
+   "url": "https://seao.gouv.qc.ca/",
+   "buyer": "CEGEP de Ste-Foy",
+   "cc": "CAN",
+   "value": 126300.0,
+   "cur": "CAD",
+   "type": "award",
+   "seen": "2026-12-07T13:47Z"
+  },
+  {
+   "src": "fr-boamp",
+   "id": "fr-boamp:26-117426",
+   "date": "2026-12-03",
+   "title": "Gestion et maintenance d'un service de location longue et moyenne durée d'une flotte de vélos à assistance électrique et de vélos cargos mis à disposition par la Communauté de Communes",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117426",
+   "buyer": "CC Estuaire et Sillon",
+   "cc": "FRA",
+   "deadline": "2027-01-08",
+   "type": "tender",
+   "place": "44",
+   "seen": "2026-12-07T13:47Z"
   },
   {
    "src": "fr-boamp",
@@ -285,6 +336,21 @@
    "type": "tender",
    "text": "Id licitación: 22/26; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Málaga; Importe: 27695136.28 EUR; Estado: EV",
    "seen": "2026-12-04T06:44Z"
+  },
+  {
+   "src": "co-secop",
+   "id": "co-secop:CO1.REQ.11435152",
+   "date": "2026-11-30",
+   "title": "ANDRES LEONARDO MUÑOZ PATIÑO",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11301110",
+   "buyer": "SECRETARÍA DISTRITAL DE MOVILIDAD",
+   "cc": "COL",
+   "place": "Bogotá, Distrito Capital de Bogotá",
+   "value": 14360000.0,
+   "cur": "COP",
+   "type": "Seleccionado",
+   "text": "PRESTAR SERVICIOS TECNICOS A LA SECRETARIA DISTRITAL DE MOVILIDAD PARA APOYAR LAS ACCIONES DE PROMOCION DIVULGACION Y ACTIVIDADES OPERATIVAS RELACIONADAS CON LOS PROYECTOS DE TRANSPORTE NO MOTORIZADO QUE ADELANTA LA SUBDIRECCION DE LA BICICLETA Y EL PEATON.",
+   "seen": "2026-12-07T13:47Z"
   },
   {
    "src": "de-doe",
