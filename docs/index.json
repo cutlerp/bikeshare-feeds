@@ -77,7 +77,7 @@
   "city": "Uherské Hradiště",
   "date": "2026-11-11",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "<urlopen error timed out>"
  },
@@ -140,7 +140,7 @@
   "city": "Uherské Hradiště",
   "date": "2026-10-21",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "<urlopen error timed out>"
  },
@@ -158,7 +158,7 @@
   "city": "Frankfurt(Oder)",
   "date": "2026-10-19",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -408,7 +408,7 @@
   "city": "Rotterdam",
   "date": "2026-09-09",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 403: Forbidden"
  },
@@ -571,7 +571,7 @@
   "city": "Kiel",
   "date": "2026-08-10",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -630,7 +630,7 @@
   "city": "Boulogne-Sur-Mer",
   "date": "2026-07-27",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.agysoft.marches-publics.info'. ("
  },
@@ -894,7 +894,7 @@
   "city": "Grudziądz",
   "date": "2026-06-03",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
  },
@@ -953,7 +953,7 @@
   "city": "Grudziądz",
   "date": "2026-05-21",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
  },
@@ -989,7 +989,7 @@
   "city": "Grudziądz",
   "date": "2026-05-18",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
  },
@@ -1076,9 +1076,9 @@
   "city": "Rotonda (PZ)",
   "date": "2026-05-07",
   "files": [],
-  "checked": "2026-12-02",
-  "status": "error",
-  "note": "HTTP Error 403: Forbidden"
+  "checked": "2026-12-07",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
  },
  "307588-2026": {
   "doc": "https://toimittaja-asiointi.tampere.fi",
@@ -1174,7 +1174,7 @@
   "city": "Grudziądz",
   "date": "2026-04-17",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
  },
@@ -1382,7 +1382,7 @@
   "city": "Łomża",
   "date": "2026-03-03",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
  },
@@ -1510,7 +1510,7 @@
   "city": "St. Wendel",
   "date": "2026-02-11",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -1614,7 +1614,7 @@
   "city": "St. Wendel",
   "date": "2026-01-19",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -1786,7 +1786,7 @@
   "city": "Bydgoszcz",
   "date": "2025-12-04",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
  },
@@ -1795,7 +1795,7 @@
   "city": "Bydgoszcz",
   "date": "2025-11-26",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
  },
@@ -1813,7 +1813,7 @@
   "city": "Bydgoszcz",
   "date": "2025-11-19",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
  },
@@ -1831,7 +1831,7 @@
   "city": "Bydgoszcz",
   "date": "2025-11-07",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
  },
@@ -1886,7 +1886,7 @@
   "city": "Bydgoszcz",
   "date": "2025-10-23",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
  },
@@ -1904,9 +1904,9 @@
   "city": "Essen",
   "date": "2025-10-15",
   "files": [],
-  "checked": "2026-12-02",
-  "status": "error",
-  "note": "HTTP Error 404: Not Found"
+  "checked": "2026-12-07",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
  },
  "674430-2025": {
   "doc": "https://www.tenderarena.cz/profil/detail.jsf?identifikator=dpmcb.cz",
@@ -2203,7 +2203,7 @@
   "city": "Ottersberg",
   "date": "2025-07-25",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -2275,7 +2275,7 @@
   "city": "Assen",
   "date": "2025-07-10",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 403: Forbidden"
  },
@@ -2357,7 +2357,7 @@
   "city": "Ottersberg",
   "date": "2025-06-26",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -2483,7 +2483,7 @@
   "city": "Memmingen",
   "date": "2025-05-28",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -2611,9 +2611,9 @@
   "city": "Salzburg",
   "date": "2025-04-22",
   "files": [],
-  "checked": "2026-12-02",
-  "status": "error",
-  "note": "<urlopen error timed out>"
+  "checked": "2026-12-07",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
  },
  "259102-2025": {
   "doc": "https://marches.agglo-muretain.fr",
@@ -2629,7 +2629,7 @@
   "city": "Estella/Lizarra",
   "date": "2025-04-17",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "<urlopen error timed out>"
  },
@@ -2675,7 +2675,7 @@
   "city": "Ottersberg",
   "date": "2025-04-07",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -2828,7 +2828,7 @@
   "city": "Ottersberg",
   "date": "2025-03-03",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -2980,9 +2980,9 @@
   "city": "Essen",
   "date": "2025-01-29",
   "files": [],
-  "checked": "2026-12-02",
-  "status": "error",
-  "note": "HTTP Error 404: Not Found"
+  "checked": "2026-12-07",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
  },
  "58111-2025": {
   "doc": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1586280",
@@ -3078,7 +3078,7 @@
   "city": "Bonn",
   "date": "2025-01-07",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 400: Bad Request"
  },
@@ -3204,7 +3204,7 @@
   "city": "Bydgoszcz",
   "date": "2024-12-02",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
  },
@@ -3483,18 +3483,18 @@
   "city": "via Cesare Battisti 657 74121 TARANTO",
   "date": "2024-08-23",
   "files": [],
-  "checked": "2026-12-02",
-  "status": "error",
-  "note": "HTTP Error 403: Forbidden"
+  "checked": "2026-12-07",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
  },
  "508364-2024": {
   "doc": "https://kymamobilita.traspare.com/",
   "city": "via Cesare Battisti 657 74121 TARANTO",
   "date": "2024-08-23",
   "files": [],
-  "checked": "2026-12-02",
-  "status": "error",
-  "note": "HTTP Error 403: Forbidden"
+  "checked": "2026-12-07",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
  },
  "505930-2024": {
   "doc": "https://cloud.3p.eu/Downloads/1/363/104/2024",
@@ -3633,7 +3633,7 @@
   "city": "Grenoble",
   "date": "2024-07-17",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "<urlopen error [Errno -5] No address associated with hostname>"
  },
@@ -3697,7 +3697,7 @@
   "city": "Rotterdam",
   "date": "2024-07-04",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 403: Forbidden"
  },
@@ -3861,7 +3861,7 @@
   "city": "Trofa",
   "date": "2024-05-16",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "<urlopen error timed out>"
  },
@@ -3893,7 +3893,7 @@
   "city": "Mladá Boleslav",
   "date": "2024-05-13",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "<urlopen error timed out>"
  },
@@ -3965,7 +3965,7 @@
   "city": "Bremen",
   "date": "2024-04-18",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -3983,7 +3983,7 @@
   "city": "Siena",
   "date": "2024-04-15",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "<urlopen error timed out>"
  },
@@ -4001,7 +4001,7 @@
   "city": "Ottersberg",
   "date": "2024-04-11",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -4054,7 +4054,7 @@
   "city": "Ottersberg",
   "date": "2024-03-19",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -4063,7 +4063,7 @@
   "city": "Fürstenfeldbruck",
   "date": "2024-03-15",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "URL can't contain control characters. '/aJs /EFormsBekVuUrl?z_param=287727' (found at least ' ')"
  },
@@ -4113,7 +4113,7 @@
   "city": "RENNES",
   "date": "2024-02-23",
   "files": [],
-  "checked": "2026-12-02",
+  "checked": "2026-12-07",
   "status": "error",
   "note": "<urlopen error timed out>"
  },
@@ -4362,6 +4362,33 @@
   "date": "2023-09-27",
   "files": [],
   "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "849681-2026": {
+  "doc": "https://eojn.hr/tender-eo/112315",
+  "city": "Koprivnica",
+  "date": "2026-12-07",
+  "files": [],
+  "checked": "2026-12-07",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "844141-2026": {
+  "doc": "https://ezamowienia.gov.pl/mp-client/search/list/ocds-148610-eddfaf9a-f4a5-4324-94d3-216c4ca792c0",
+  "city": "Stalowa Wola",
+  "date": "2026-12-04",
+  "files": [],
+  "checked": "2026-12-07",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "843299-2026": {
+  "doc": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SVxkw%2BggkZQ36J9Lctlsuw%3D%3D",
+  "city": "Muriedas - Camargo",
+  "date": "2026-12-04",
+  "files": [],
+  "checked": "2026-12-07",
   "status": "manual",
   "note": "portal page with no public file links (login or search needed)"
  }
