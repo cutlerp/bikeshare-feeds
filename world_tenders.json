@@ -1,63 +1,63 @@
 {
- "updatedAt": "2026-12-09T21:42Z",
- "since": "2026-11-18",
+ "updatedAt": "2026-12-10T01:13Z",
+ "since": "2026-11-19",
  "sources": {
   "uk-fts": {
    "ok": true,
    "found": 3,
-   "at": "2026-12-09T21:42Z",
-   "secs": 26
+   "at": "2026-12-10T01:13Z",
+   "secs": 30
   },
   "uk-cf": {
    "ok": true,
-   "found": 2,
-   "at": "2026-12-07T13:47Z",
+   "found": 1,
+   "at": "2026-12-10T01:13Z",
    "secs": 29
   },
   "ca-seao": {
    "ok": true,
-   "found": 8,
-   "at": "2026-12-07T13:47Z",
-   "secs": 10
+   "found": 7,
+   "at": "2026-12-10T01:13Z",
+   "secs": 9
   },
   "br-pncp": {
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-09T21:42Z",
+   "at": "2026-12-10T01:13Z",
    "found": 0,
-   "secs": 431
+   "secs": 423
   },
   "co-secop": {
    "ok": true,
    "found": 4,
-   "at": "2026-12-07T13:47Z",
+   "at": "2026-12-10T01:13Z",
    "secs": 9
   },
   "fr-boamp": {
    "ok": true,
-   "found": 9,
-   "at": "2026-12-07T13:47Z",
+   "found": 10,
+   "at": "2026-12-10T01:13Z",
    "secs": 13
   },
   "de-doe": {
-   "ok": false,
-   "error": "URLError: <urlopen error [Errno 110] Connection timed out>",
-   "at": "2026-12-07T13:47Z",
-   "found": 0
+   "ok": true,
+   "found": 22,
+   "at": "2026-12-10T01:13Z",
+   "secs": 19
   },
   "es-place": {
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-09T21:42Z",
-   "found": 5,
-   "secs": 586
+   "at": "2026-12-10T01:13Z",
+   "found": 9,
+   "secs": 436
   }
  },
  "state": {
   "br-pncp": {
-   "next_page": 341
+   "next_page": 359
   },
   "es-place": {
    "done_to": "2026-11-30"
@@ -103,6 +103,108 @@
    "seen": "2026-12-09T21:42Z"
   },
   {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-db1140ee-affb-4bd7-8f36-fab28bb29a08",
+   "date": "2026-12-09",
+   "title": "Tischlerarbeiten Türen - Neubau einer Wohnanlage für Studierende KIT Campus Ost",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=f85843e3-434d-46ea-a7cf-0fc0ac4b315f",
+   "buyer": "Studierendenwerk Karlsruhe AöR",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Der Auftraggeber / AG Studierendenwerk Karlsruhe AöR errichtet auf dem Gelände KIT Ost, ehemalige Mackensen Kaserne, mit der postalischen Anschrift Rintheimer Querallee 2c (Flurstück Nr. 22808/38) eine Wohnanlage für Studierende, bestehend aus einem Neubau und dem Umbau und Sanierung eines denkmalge",
+   "seen": "2026-11-17T11:37Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-88595a3d-7809-4847-93d3-e3d909d11e1a",
+   "date": "2026-12-09",
+   "title": "MKK-WVSS: Ausstattung Werkräume",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=41b36ac1-aae6-45a8-8f6a-75a14c607638",
+   "buyer": "Kreisausschuss des Main.Kinzig-Kreises",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Lieferung und betriebsfertige Montage der Ausstattungen des Werkraums, eines angrenzenden Sammlungs- und Maschinenraums sowie einer Fahrradwerkstatt im Erweiterungsbau des Erdgeschosses der Werner-von-Siemens-Schule in Maintal-Dörnigheim.",
+   "seen": "2026-12-10T01:13Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-e4133af7-0507-4131-977a-a93e2cc021fd",
+   "date": "2026-12-09",
+   "title": "Fahrradleasing für Mitarbeitende",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=fd39bc9f-1b12-4872-9cc6-5eda8871e247",
+   "buyer": "Universitätsklinikum Hamburg-Eppendorf",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Fahrradleasing für Mitarbeitende",
+   "seen": "2026-12-10T01:13Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-96c63c62-900c-4851-b277-2a86e828c34e",
+   "date": "2026-12-08",
+   "title": "Cafeterianeubau Schule an der Niers - TGA-Planung (HLS)",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=85237099-1ee5-4f2e-8156-695c843929b4",
+   "buyer": "Kreis Viersen - Abteilung 11/1",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Planungsleistung für den Neubau einer Cafeteria mit Verteiler-bzw. Frischeküche mit Ausgabetheke, Speisesaal für ca. 80 - 100 Kinder, Kühl-, Trocken- und Abfalllager, Putzmittelraum, Personalraum mit WC, eigenem Hausanschluss-/Haustechnikraum, einem zusätzlichen Lager für Spielgeräte und Fahrräder a",
+   "seen": "2026-11-30T04:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-a3f767fe-186c-4c77-93d6-1ba51f88bd4c",
+   "date": "2026-12-08",
+   "title": "Rahmenvereinbarung über die Bereitstellung von Fahrrädern im Wege des Dienstradleasings für die Beschäftigten der Stadt Waiblingen",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=b2424888-0fc7-42c7-bb1d-1d261f65b3b1",
+   "buyer": "Stadt Waiblingen",
+   "cc": "DEU",
+   "value": 1250000.0,
+   "cur": "EUR",
+   "type": "tender",
+   "text": "Die Stadt Waiblingen beabsichtigt den Abschluss einer Rahmenvereinbarung mit einem Wirtschaftsteilnehmer über die Bereitstellung von Fahrrädern im Wege des Dienstradleasings für ihre Beschäftigten. Gegenstand der Rahmenvereinbarung sind die Bereitstellung und Abwicklung von Fahrradleasingverträgen",
+   "seen": "2026-11-17T11:37Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-98e1b286-5606-4e99-80cf-1e758bf8d195",
+   "date": "2026-12-08",
+   "title": "Abschluss eines Rahmenvertrags zur Vereinbarung von Leasingverträgen für Mitarbeiter-Fahrrad- Leasing",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=be8e2712-2614-4abf-aedd-737352d2a99e",
+   "buyer": "MD Medizinischer Dienst Bayern",
+   "cc": "DEU",
+   "value": 1.0,
+   "cur": "EUR",
+   "type": "tender",
+   "text": "Der Medizinische Dienst Bayern beabsichtigt, die in den Vergabeunterlagen beschriebenen Leistungen durch den \"Abschluss eines Rahmenvertrags zur Vereinbarung von Leasingverträgen für Mitarbeiterfahrräder\" zu beschaffen. Der MD Bayern beabsichtigt, einen Rahmenvertrag mit einer Laufzeit von 24 Monat",
+   "seen": "2026-12-10T01:13Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-5ec81de8-a947-45c8-ba3d-eeca8aba4ecf",
+   "date": "2026-12-08",
+   "title": "Weiterentwicklung Projektmanagementleistung der Marketing- und Kommunikationsmaßnahmen \"Radnetz Deutschland\"",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=a9c3ef47-e451-4719-9a9a-5aac8ed7ad95",
+   "buyer": "Bundesamt für Logistik und Mobilität",
+   "cc": "DEU",
+   "value": 387605.02,
+   "cur": "EUR",
+   "type": "award",
+   "text": "Gegenstand der Ausschreibung sind Leistungen des Projekt- und Kommunikationsmanagements sowie die konzeptionelle Ausarbeitung und Umsetzung. Ziel ist es, die GS RN-D bei der Koordination und Weiterentwicklung des RN-D zu unterstützen, dessen Etablierung als nationales touristisches Leitprodukt vora",
+   "seen": "2026-12-10T01:13Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-6c1b0f71-8dc4-488c-949b-9fc2e23ce272",
+   "date": "2026-12-08",
+   "title": "Gemeinschaftsmaßnahme Gemeinde Teutschenthal/WAZV Saalkreis/MITNETZ Strom - Teutschenthal 2. BA Bergstraße / Am Anger",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=3591feb8-118f-4cf8-9b75-fc4eacc19421",
+   "buyer": "Gemeinde Teutschenthal",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Gewerk 0 - Baustelleneinrichtung und Verkehrssicherung Gewerk 1 - Erneuerung / Neubau Regenwasserkanalisation Gewerk 2 - Erneuerung / Dimensionserweiterung Trinkwasserleitungen Gewerk 3 - Straßenbau \"Am Anger\" / Restflächen \"Bergstraße\" Gewerk 4 - Ausweisung und Errichtung Fahrradstraße \"Bergstraße/",
+   "seen": "2026-12-10T01:13Z"
+  },
+  {
    "src": "es-place",
    "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611582",
    "date": "2026-12-07",
@@ -117,6 +219,30 @@
    "seen": "2026-11-21T07:53Z"
   },
   {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-770f9a44-ef4e-43b9-b399-965fb3c4e24f",
+   "date": "2026-12-07",
+   "title": "11-0188 Erfurt, Konrad-Zuse-Str. 11, Neugestaltung Eingangsbereich - Los 1 Rufanlage, Beleuchtung und Videoüberwachung",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=f0c461fd-597d-4245-828d-fe9945e3de5c",
+   "buyer": "Landesentwicklungsgesellschaft Thüringen mbH (LEG Thüringen)",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Rufanlage innen und außen - Tür-Kontroll-System inkl. Unterputzmontage - Codeschlossmodul für Tür-Kontroll-System - Versorgungs- und Steuergerät für Videoanlage - 80 Stck. Audio Innenstation zum Freisprechen Beleuchtung und Videoüberwachung - 2 Wanddurchbrüche inkl. Brandschutzabschottung - 2 Stck.",
+   "seen": "2026-11-25T11:43Z"
+  },
+  {
+   "src": "fr-boamp",
+   "id": "fr-boamp:26-118321",
+   "date": "2026-12-07",
+   "title": "Repérage, reconditionnement et distribution de cycles et packs sécurité vélo",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118321",
+   "buyer": "Département de la Haute-Savoie",
+   "cc": "FRA",
+   "type": "tender",
+   "place": "74",
+   "seen": "2026-12-10T01:13Z"
+  },
+  {
    "src": "fr-boamp",
    "id": "fr-boamp:26-117504",
    "date": "2026-12-06",
@@ -127,6 +253,20 @@
    "type": "tender",
    "place": "75, 77, 78, 91, 92, 93, 95, 94",
    "seen": "2026-12-07T13:47Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-926c5eda-fbf0-4789-8cea-19b571db5d52",
+   "date": "2026-12-06",
+   "title": "Rahmenvereinbarung über das Leasen von Fahrrädern für kom. Beschäftigte im Entgeltumwandlungsmodell",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=f8787bb0-d4a6-4163-8bab-244ddb9c0256",
+   "buyer": "Gemeinde Südbrookmerland",
+   "cc": "DEU",
+   "value": 394358.76,
+   "cur": "EUR",
+   "type": "award",
+   "text": "Der Auftraggeber beabsichtigt, ein Angebot zum Dienstrad-Leasing für Mitarbeitende einzuführen. Grundlage hierfür ist der mit Wirkung vom 01.03.2021 in Kraft getretene Tarifvertrag zur Entgeltumwandlung zum Zwecke des Leasings von Fahrrädern im kommunalen öffentlichen Dienst (TV-Fahrradleasing). Im",
+   "seen": "2026-12-10T01:13Z"
   },
   {
    "src": "fr-boamp",
@@ -198,6 +338,122 @@
    "seen": "2026-12-09T21:42Z"
   },
   {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-7e16efa6-6bb3-4718-8556-d6235a4bd59f",
+   "date": "2026-12-04",
+   "title": "Dienstrad-Leasing für Mitarbeitende der DAK-Gesundheit",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=b655ea2b-00db-4029-99c0-75cda126bb19",
+   "buyer": "DAK-Gesundheit",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Im Rahmen einer Dienstradüberlassung stellt die DAK-G ihren bestellberechtigten Mitarbeitenden auf Wunsch ein Fahrrad ohne oder mit Motorunterstützung bis 25 km/h - sog. Pedelecs - oder ein Spezialrad (wie Dreirad, Tandem, Rollstuhlfahrrad und E-Bike für Mitarbeitende mit Beeinträchtigungen (im Fo",
+   "seen": "2026-11-17T11:37Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-32e3b1ca-1d43-47f0-8e6d-70651cb1fb55",
+   "date": "2026-12-04",
+   "title": "Neuorganisation und Revitalisierung des Standortes AOK- Darmstadt \"Rückbau, Entkernung, Schadstoffsanierung\"",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=91a87042-7d6d-42dd-9fe7-137bcd115fc3",
+   "buyer": "AOK - Die Gesundheitskasse in Hessen",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Die AOK Hessen plant die Sanierung und Neuordnung des bestehenden Verwaltungsstandortes in der Neckarstraße 9, 64283 Darmstadt. Ziel der Maßnahme ist die Anpassung des Standortes an moderne und flexible Arbeitsstrukturen sowie die umfassende bauliche und energetische Ertüchtigung des bestehenden Geb",
+   "seen": "2026-11-27T13:45Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-c7ac9619-482d-4f71-9fdc-f2876a25b573",
+   "date": "2026-12-04",
+   "title": "Rahmenvereinbarung Fahrradleasing (Dienstradleasing) für den Landkreis Leipzig",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=cb2deacc-87c6-4d71-9e0f-4952035f4b2f",
+   "buyer": "Landratsamt Landkreis Leipzig",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Rahmenvereinbarung zur Implementierung und Abwicklung des Fahrradleasings auf Basis des Tarifvertrags zur Entgeltumwandlung zum Zwecke des Leasings von Fahrrädern im kommunalen öffentlichen Dienst (TV-Fahrradleasing).",
+   "seen": "2026-12-10T01:13Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-50a927de-eba1-49ab-b99e-5a9286e03970",
+   "date": "2026-12-04",
+   "title": "beabsichtigte Ausschreibung, Leuthener Str. 24, Komplexmodernisierung",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=50a927de-eba1-49ab-b99e-5a9286e03970",
+   "buyer": "Gebäudewirtschaft Cottbus GmbH",
+   "cc": "DEU",
+   "type": "planning",
+   "text": "1. geplante Baumaßnahmen/-Leistungen Bei der Gesamtmaßnahme handelt es sich um die Instandsetzung/Modernisierung eines Mehrfamilienhauses, mit folgendem Leistungsumfang in verschiedenen Losen/ Gewerken. - Baustelleneinrichtung - Abbrucharbeiten - Gerüstarbeiten / Fassade (WDVS) / allseitig - Dachar",
+   "seen": "2026-12-10T01:13Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-635cd548-3b38-492d-9ba1-525e1347675f",
+   "date": "2026-12-04",
+   "title": "Unterstützenden Projektleitung und GU-Steuerung (U-PL) für das Bauvorhaben \"Neues Gebäude Düsseldorf\"",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=2a5d020d-2dd0-41e9-a243-13ad6d9d1be4",
+   "buyer": "NRW.BANK AöR",
+   "cc": "DEU",
+   "type": "award",
+   "text": "Die NRW.BANK beabsichtigt auf dem Teil-Grundstück Düsseldorf, Haroldstraße 5, Gemarkung Neustadt, Flur 1, Flurstück 871 einen Neubau für den Standort Düsseldorf zu erstellen. Auf dem Gesamtgrundstück sollen neben dem Gebäude für die NRW.BANK auch ein Gebäude zur Unterbringung des Ministeriums der F",
+   "seen": "2026-12-10T01:13Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20897352",
+   "date": "2026-12-04",
+   "title": "Obra rehabilitación paseo de la ermita_carril bici",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7qXD0ssb3%2Bctm4eBPtV6eQ%3D%3D",
+   "cc": "ESP",
+   "value": 35097857.0,
+   "cur": "EUR",
+   "buyer": "Alcaldía del Ayuntamiento de Corral de Almaguer",
+   "type": "tender",
+   "text": "Id licitación: 1642/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Corral de Almaguer; Importe: 350978.57 EUR; Estado: EV",
+   "seen": "2026-12-10T01:13Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19910565",
+   "date": "2026-12-04",
+   "title": "Suministro, instalación y puesta en marcha de aparcabicicletas seguros para bicicletas y patinetes en Mairena del Aljarafe.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yUTrEBr12QA7u6%2B%2FR7DUoA%3D%3D",
+   "cc": "ESP",
+   "value": 475800.0,
+   "cur": "EUR",
+   "buyer": "Alcaldía del Ayuntamiento de Mairena del Aljarafe",
+   "type": "tender",
+   "text": "Id licitación: 12274/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Mairena del Aljarafe; Importe: 475800 EUR; Estado: ADJ",
+   "seen": "2026-12-10T01:13Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062126",
+   "date": "2026-12-04",
+   "title": "Sistema de préstamo de bicicletas eléctricas en el municipio de Camargo incluido en el Plan de Actuación Integrado de Camargo",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SVxkw%2BggkZQ36J9Lctlsuw%3D%3D",
+   "cc": "ESP",
+   "value": 42099072.0,
+   "cur": "EUR",
+   "buyer": "Alcaldía del Ayuntamiento de Camargo",
+   "type": "tender",
+   "text": "Id licitación: CON/2026/42; Órgano de Contratación: Alcaldía del Ayuntamiento de Camargo; Importe: 420990.72 EUR; Estado: PUB",
+   "seen": "2026-12-10T01:13Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062169",
+   "date": "2026-12-04",
+   "title": "Servicio de prestaciones técnicas y medios humanos para la retransmisión de las carreras de montaña 2027: Transgrancanaria, Magma Bike Maratón, Reventon El Paso, Bluetrail y Transvulcania",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PXeyp%2BIkJkZVq4S9zvaQpQ%3D%3D",
+   "cc": "ESP",
+   "value": 8833355.0,
+   "cur": "EUR",
+   "buyer": "Televisión Pública de Canarias, S.A.",
+   "type": "tender",
+   "text": "Id licitación: TVPC_20S_26; Órgano de Contratación: Televisión Pública de Canarias, S.A.; Importe: 88333.55 EUR; Estado: PUB",
+   "seen": "2026-12-10T01:13Z"
+  },
+  {
    "src": "uk-fts",
    "id": "uk-fts:ocds-h6vhtk-07ca80",
    "date": "2026-12-03",
@@ -265,6 +521,91 @@
    "type": "tender",
    "place": "44",
    "seen": "2026-12-07T13:47Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-c7ad2693-4cdf-4327-ac6f-df42788ccd74",
+   "date": "2026-12-03",
+   "title": "Rahmenvereinbarung Dienstradleasing",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=5484df03-be63-4058-b889-1214348e8402",
+   "buyer": "Stadt Osnabrück - FD Öffentliche Aufträge",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Rahmenvereinbarung Dienstradleasing",
+   "seen": "2026-12-10T01:13Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-d8ddddf4-92aa-49dc-9b74-62ce92ad39ab",
+   "date": "2026-12-03",
+   "title": "Rahmenvereinbarung über das Leasing von Fahrrädern für die Mitarbeitenden des Landkreises Havelland, der Städte Nauen und Falkensee sowie der Gemeinde Wustermark",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=c64f7f7f-9b48-4b0e-abe6-677846397ef1",
+   "buyer": "Landkreis Havelland - Der Landrat -",
+   "cc": "DEU",
+   "type": "award",
+   "text": "Seit 2023 bieten der Landkreis Havelland als Ausschreibungsführer sowie die Verwaltungen der Städte Nauen und Falkensee sowie der Gemeinde Wustermark ihren Mitarbeitenden im Rahmen der betrieblichen Gesundheitsförderung, zur Stärkung der Position als attraktive Arbeitgeber sowie als Beitrag für mehr",
+   "seen": "2026-12-10T01:13Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-1c0db615-7b64-40de-8b33-3ef6d60dc3e2",
+   "date": "2026-12-03",
+   "title": "Freianlagen Gewerk Garten- und Landschaftsbau",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=7433e0e1-e12b-48c3-ba5f-018a2d231750",
+   "buyer": "Studierendenwerk Bonn AöR - Vergabestelle -",
+   "cc": "DEU",
+   "type": "award",
+   "text": "Bei der Maßnahme handelt es sich um die Herstellung der Freianlagen des Neubaus der Zentralmensa, des Studierendenservicezentrums und des Studentischen Wohnens in Bonn. Die Baustelle befindet sich innerhalb eines dicht bebauten innerstädtischen Blocks in der Bonner Südstadt. Der Planungsumgriff für",
+   "seen": "2026-12-10T01:13Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-f2109ea6-a627-4638-b9fa-5f3e2844f734",
+   "date": "2026-12-03",
+   "title": "Ehestorfer Weg 14 - GaLa-Bau",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=9f6290f0-bfee-43b1-9adf-d363ebd0650d",
+   "buyer": "GMH | Gebäudemanagement Hamburg GmbH",
+   "cc": "DEU",
+   "value": 22220000.0,
+   "cur": "EUR",
+   "type": "tender",
+   "text": "Die GMH | Gebäudemanagement Hamburg GmbH ist ein städtisches Unternehmen, welches u.a. für über 50 allgemeinbildende Schulen im Süden Hamburgs (Wilhelmsburg und Harburg) sowie für Gebäude des Hochschul- und Kommunalbaus die Dienstleistungen des Baus, des Betriebes und der Bewirtschaftung wahrnimmt.",
+   "seen": "2026-12-10T01:13Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-26109596",
+   "date": "2026-12-03",
+   "title": "Aufrüstung und Neubau von Radabstellanlagen",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26109596",
+   "buyer": "Stadt Schöningen",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Die Stadt Schöningen hat sich dem \"Masterplan - 100 % Klimaschutz im Großraum Braunschweig\" angeschlossen und sich zum Ziel gesetzt, durch die Einrichtung eines Klimaschutzmanagements ausgewählte Maßnahmen daraus umzusetzen. Eine dieser ausgewählten Maßnahmen ist die \"Qualitätsoffensive für ein opti",
+   "seen": "2026-12-10T01:13Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-26109232",
+   "date": "2026-12-03",
+   "title": "Rahmenvereinbarung über die Lieferung von Fahrradersatzteilen",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26109232",
+   "buyer": "Universitätsklinikum Münster",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Rahmenvereinbarung über die Lieferung von Fahrradersatzteilen",
+   "seen": "2026-12-10T01:13Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-26109904",
+   "date": "2026-12-03",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26109904",
+   "buyer": "Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Einfriedung, Fahrradstellplatz, Wegebau",
+   "seen": "2026-12-10T01:13Z"
   },
   {
    "src": "fr-boamp",
@@ -600,18 +941,6 @@
   },
   {
    "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-7e16efa6-6bb3-4718-8556-d6235a4bd59f",
-   "date": "2026-11-27",
-   "title": "Dienstrad-Leasing für Mitarbeitende der DAK-Gesundheit",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=c397c156-585c-40b0-8048-e3c5489d4247",
-   "buyer": "DAK-Gesundheit",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Im Rahmen einer Dienstradüberlassung stellt die DAK-G ihren bestellberechtigten Mitarbeitenden auf Wunsch ein Fahrrad ohne oder mit Motorunterstützung bis 25 km/h - sog. Pedelecs - oder ein Spezialrad (wie Dreirad, Tandem, Rollstuhlfahrrad und E-Bike für Mitarbeitende mit Beeinträchtigungen (im Fo",
-   "seen": "2026-11-17T11:37Z"
-  },
-  {
-   "src": "de-doe",
    "id": "de-doe:ocds-mnwr74-173f13e5-b03e-4387-848f-d71fe9e7feb0",
    "date": "2026-11-27",
    "title": "RV Fahrradleasing für die Landeshauptstadt Dresden",
@@ -621,18 +950,6 @@
    "type": "award",
    "text": "Rahmenvereinbarung für die Bereitstellung von fabrikneuen Fahrrädern im Wege des Leasings (Teilamortisierungsleasing) zur dienstlichen und privaten Nutzung einschließlich Versicherungs-, Schulungs- und Serviceleistungen (insbesondere Abwicklung der Bestell-, Rückgabe- und Schadenabwicklungsprozesse,",
    "seen": "2026-11-17T11:37Z"
-  },
-  {
-   "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-96c63c62-900c-4851-b277-2a86e828c34e",
-   "date": "2026-11-27",
-   "title": "Cafeterianeubau Schule an der Niers - TGA-Planung (HLS)",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=5e3b83e6-5b80-4da4-85b1-55f0acaa10dd",
-   "buyer": "Kreis Viersen - Abteilung 11/1",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Planungsleistung für den Neubau einer Cafeteria mit Verteiler-bzw. Frischeküche mit Ausgabetheke, Speisesaal für ca. 80 - 100 Kinder, Kühl-, Trocken- und Abfalllager, Putzmittelraum, Personalraum mit WC, eigenem Hausanschluss-/Haustechnikraum, einem zusätzlichen Lager für Spielgeräte und Fahrräder a",
-   "seen": "2026-11-30T04:34Z"
   },
   {
    "src": "de-doe",
@@ -758,18 +1075,6 @@
    "cc": "DEU",
    "type": "tender",
    "text": "Verwertung von Altreifen (AVV 160103) inkl. Containergestellung und Transport von verschiedenen Standorten der Stadt Hannover und Region Hannover. Das Material stammt aus der Anlieferung von Privatkunden auf unseren Wertstoffhöfen in der gesamten Region Hannover. Hier beträgt die geschätzte Jahresme",
-   "seen": "2026-11-27T13:45Z"
-  },
-  {
-   "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-32e3b1ca-1d43-47f0-8e6d-70651cb1fb55",
-   "date": "2026-11-26",
-   "title": "Neuorganisation und Revitalisierung des Standortes AOK- Darmstadt \"Rückbau, Entkernung, Schadstoffsanierung\"",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=da11757f-dddb-41b8-b59a-eaa3f60da227",
-   "buyer": "AOK - Die Gesundheitskasse in Hessen",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Die AOK Hessen plant die Sanierung und Neuordnung des bestehenden Verwaltungsstandortes in der Neckarstraße 9, 64283 Darmstadt. Ziel der Maßnahme ist die Anpassung des Standortes an moderne und flexible Arbeitsstrukturen sowie die umfassende bauliche und energetische Ertüchtigung des bestehenden Geb",
    "seen": "2026-11-27T13:45Z"
   },
   {
@@ -980,18 +1285,6 @@
    "type": "tender",
    "text": "Id licitación: 2026_0087; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Murcia; Importe: 33546.6 EUR; Estado: ADJ",
    "seen": "2026-11-25T08:09Z"
-  },
-  {
-   "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-770f9a44-ef4e-43b9-b399-965fb3c4e24f",
-   "date": "2026-11-23",
-   "title": "11-0188 Erfurt, Konrad-Zuse-Str. 11, Neugestaltung Eingangsbereich - Los 1 Rufanlage, Beleuchtung und Videoüberwachung",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=f0c461fd-597d-4245-828d-fe9945e3de5c",
-   "buyer": "Landesentwicklungsgesellschaft Thüringen mbH (LEG Thüringen)",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Rufanlage innen und außen - Tür-Kontroll-System inkl. Unterputzmontage - Codeschlossmodul für Tür-Kontroll-System - Versorgungs- und Steuergerät für Videoanlage - 80 Stck. Audio Innenstation zum Freisprechen Beleuchtung und Videoüberwachung - 2 Wanddurchbrüche inkl. Brandschutzabschottung - 2 Stck.",
-   "seen": "2026-11-25T11:43Z"
   },
   {
    "src": "ca-seao",
@@ -1607,18 +1900,6 @@
   },
   {
    "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-db1140ee-affb-4bd7-8f36-fab28bb29a08",
-   "date": "2026-11-15",
-   "title": "Tischlerarbeiten Türen - Neubau einer Wohnanlage für Studierende KIT Campus Ost",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=3dd0549b-12bd-4a12-b202-72107e394c67",
-   "buyer": "Studierendenwerk Karlsruhe AöR",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Der Auftraggeber / AG Studierendenwerk Karlsruhe AöR errichtet auf dem Gelände KIT Ost, ehemalige Mackensen Kaserne, mit der postalischen Anschrift Rintheimer Querallee 2c (Flurstück Nr. 22808/38) eine Wohnanlage für Studierende, bestehend aus einem Neubau und dem Umbau und Sanierung eines denkmalge",
-   "seen": "2026-11-17T11:37Z"
-  },
-  {
-   "src": "de-doe",
    "id": "de-doe:ocds-mnwr74-7fc644fd-c340-4c0e-b44b-e6869936ff82",
    "date": "2026-11-15",
    "title": "DLR Standort Zittau, GI Neubau Bürogeb. Versuchshalle DI, Dacharbeiten Fahrradunterstand (26-0060_B)",
@@ -1901,20 +2182,6 @@
    "cc": "DEU",
    "type": "tender",
    "text": "Die Gemeinde Weißenbrunn plant auf dem gemeindeeigenen Grundstück in Thonberg, die Errichtung eines Feuerwehrhauses für die Gemeindeteile Thonberg und Reuth. Das Gebäude ist als Gemeinschaftsanlage der beiden Feuerwehren, mit 3 Stellplätzen 12,50 m x 4,50 m geplant. Die Planung berücksichtigt die Mö",
-   "seen": "2026-11-17T11:37Z"
-  },
-  {
-   "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-a3f767fe-186c-4c77-93d6-1ba51f88bd4c",
-   "date": "2026-11-11",
-   "title": "Rahmenvereinbarung über die Bereitstellung von Fahrrädern im Wege des Dienstradleasings für die Beschäftigten der Stadt Waiblingen",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=05a9d37e-ffcd-4e82-8e64-5f370a1d6906",
-   "buyer": "Stadt Waiblingen",
-   "cc": "DEU",
-   "value": 1250000.0,
-   "cur": "EUR",
-   "type": "tender",
-   "text": "Die Stadt Waiblingen beabsichtigt den Abschluss einer Rahmenvereinbarung mit einem Wirtschaftsteilnehmer über die Bereitstellung von Fahrrädern im Wege des Dienstradleasings für ihre Beschäftigten. Gegenstand der Rahmenvereinbarung sind die Bereitstellung und Abwicklung von Fahrradleasingverträgen",
    "seen": "2026-11-17T11:37Z"
   },
   {
