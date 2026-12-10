@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-10T01:13Z",
+ "updatedAt": "2026-12-10T23:30Z",
  "since": "2026-11-19",
  "sources": {
   "uk-fts": {
    "ok": true,
-   "found": 3,
-   "at": "2026-12-10T01:13Z",
+   "found": 4,
+   "at": "2026-12-10T23:30Z",
    "secs": 30
   },
   "uk-cf": {
@@ -24,9 +24,9 @@
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-10T01:13Z",
-   "found": 0,
-   "secs": 423
+   "at": "2026-12-10T23:30Z",
+   "found": 5,
+   "secs": 421
   },
   "co-secop": {
    "ok": true,
@@ -50,20 +50,105 @@
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-10T01:13Z",
-   "found": 9,
-   "secs": 436
+   "at": "2026-12-10T23:30Z",
+   "found": 5,
+   "secs": 487
   }
  },
  "state": {
   "br-pncp": {
-   "next_page": 359
+   "next_page": 427
   },
   "es-place": {
    "done_to": "2026-11-30"
   }
  },
  "notices": [
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19910565",
+   "date": "2026-12-10",
+   "title": "Suministro, instalación y puesta en marcha de aparcabicicletas seguros para bicicletas y patinetes en Mairena del Aljarafe.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yUTrEBr12QA7u6%2B%2FR7DUoA%3D%3D",
+   "cc": "ESP",
+   "value": 475800.0,
+   "cur": "EUR",
+   "buyer": "Alcaldía del Ayuntamiento de Mairena del Aljarafe",
+   "type": "tender",
+   "text": "Id licitación: 12274/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Mairena del Aljarafe; Importe: 475800 EUR; Estado: RES",
+   "seen": "2026-12-10T01:13Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062169",
+   "date": "2026-12-10",
+   "title": "Servicio de prestaciones técnicas y medios humanos para la retransmisión de las carreras de montaña 2027: Transgrancanaria, Magma Bike Maratón, Reventon El Paso, Bluetrail y Transvulcania",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PXeyp%2BIkJkZVq4S9zvaQpQ%3D%3D",
+   "cc": "ESP",
+   "value": 8833355.0,
+   "cur": "EUR",
+   "buyer": "Televisión Pública de Canarias, S.A.",
+   "type": "tender",
+   "text": "Id licitación: TVPC_20S_26; Órgano de Contratación: Televisión Pública de Canarias, S.A.; Importe: 88333.55 EUR; Estado: PUB",
+   "seen": "2026-12-10T01:13Z"
+  },
+  {
+   "src": "uk-fts",
+   "id": "uk-fts:ocds-h6vhtk-07cf3a",
+   "date": "2026-12-10",
+   "title": "The People's Network E-bikes Fleet Operator",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116993-2026",
+   "buyer": "South Yorkshire Mayoral Combined Authority",
+   "cc": "GBR",
+   "value": 180000.0,
+   "cur": "GBP",
+   "deadline": "2027-01-18",
+   "type": "tender",
+   "text": "The Fleet Operator shall provide mobilisation and operational fleet management services in support of The People's Network E-bike Scheme. The services shall be delivered through two phases, Mobilisation Phase South Yorkshire (Barnsley, Doncaster, Rotherham & Sheffield and Operational Phase (Sheffiel",
+   "seen": "2026-12-10T23:30Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21087802",
+   "date": "2026-12-10",
+   "title": "Contrato de obras de restauración y acondicionamiento del carril bici del Parque Fluvial de Fuengirola",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=dcpAkhFvRntxseVhcqrkhw%3D%3D",
+   "cc": "ESP",
+   "value": 6077889.0,
+   "cur": "EUR",
+   "buyer": "Junta de Gobierno del Ayuntamiento de Fuengirola",
+   "type": "tender",
+   "text": "Id licitación: CONTR-2026000107; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Fuengirola; Importe: 60778.89 EUR; Estado: PUB",
+   "seen": "2026-12-10T23:30Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21087834",
+   "date": "2026-12-10",
+   "title": "Obras de construcción del carril bici por la Calle Campos Crespo (Tramos Tres cruces), José Roca Coll, Pío XI y Cuenca (Tramo Manuel Simó-Nicolás Factor), de los Presupuestos Participativos 2022-2023 (Propuestas de Inversión nº 6805).",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=dlrSPo1Tu%2FCsNfRW6APEDw%3D%3D",
+   "cc": "ESP",
+   "value": 79174697.0,
+   "cur": "EUR",
+   "buyer": "Junta de Gobierno del Ajuntament de València",
+   "type": "tender",
+   "text": "Id licitación: 04101/2026/273-O; Órgano de Contratación: Junta de Gobierno del Ajuntament de València; Importe: 791746.97 EUR; Estado: PUB",
+   "seen": "2026-12-10T23:30Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20935616",
+   "date": "2026-12-10",
+   "title": "Servicio de transporte mediante camión-grúa de las estaciones de bicicletas del Servicio de Bicimad",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1rhbuV45PfcS7pcxhTeWOg%3D%3D",
+   "cc": "ESP",
+   "value": 6964416.0,
+   "cur": "EUR",
+   "buyer": "Empresa Municipal de Transportes de Madrid, S.A.",
+   "type": "tender",
+   "text": "Id licitación: 26/133/3; Órgano de Contratación: Empresa Municipal de Transportes de Madrid, S.A.; Importe: 69644.16 EUR; Estado: EV",
+   "seen": "2026-12-10T23:30Z"
+  },
   {
    "src": "uk-fts",
    "id": "uk-fts:ocds-h6vhtk-0648ff",
@@ -243,6 +328,36 @@
    "seen": "2026-12-10T01:13Z"
   },
   {
+   "src": "br-pncp",
+   "id": "br-pncp:33457634000127-1-001306/2026",
+   "date": "2026-12-07",
+   "title": "Aquisição de bicicleta ergométrica para 25 CIPM",
+   "url": "https://pncp.gov.br/app/editais/33457634000127/2026/1306",
+   "buyer": "POLICIA MILITAR DA BAHIA",
+   "cc": "BRA",
+   "place": "Juazeiro, BA",
+   "value": 6558.0,
+   "cur": "BRL",
+   "deadline": "2026-12-14",
+   "type": "tender",
+   "seen": "2026-12-10T23:30Z"
+  },
+  {
+   "src": "br-pncp",
+   "id": "br-pncp:27167477000112-1-000627/2026",
+   "date": "2026-12-07",
+   "title": "AQUISIÇÃO DE BICICLETAS, DESTINADAS À PREMIAÇÃO DO CONCURSO MUNICIPAL DO PROJETO MPT NA ESCOLA, EM CUMPRIMENTO À NOTIFICAÇÃO N 13.6262026, CONFORMEDISPONIBILIDADE DE RECURSOS FINANCEIROS ORIUNDOS DOS TERMOS DE AJUSTAMENTO DE CONDUTA-TACS N 152016 E N 532024.",
+   "url": "https://pncp.gov.br/app/editais/27167477000112/2026/627",
+   "buyer": "MUNICIPIO DE SAO MATEUS",
+   "cc": "BRA",
+   "place": "São Mateus, ES",
+   "value": 25442.96,
+   "cur": "BRL",
+   "deadline": "2026-12-11",
+   "type": "tender",
+   "seen": "2026-12-10T23:30Z"
+  },
+  {
    "src": "fr-boamp",
    "id": "fr-boamp:26-117504",
    "date": "2026-12-06",
@@ -413,20 +528,6 @@
   },
   {
    "src": "es-place",
-   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19910565",
-   "date": "2026-12-04",
-   "title": "Suministro, instalación y puesta en marcha de aparcabicicletas seguros para bicicletas y patinetes en Mairena del Aljarafe.",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yUTrEBr12QA7u6%2B%2FR7DUoA%3D%3D",
-   "cc": "ESP",
-   "value": 475800.0,
-   "cur": "EUR",
-   "buyer": "Alcaldía del Ayuntamiento de Mairena del Aljarafe",
-   "type": "tender",
-   "text": "Id licitación: 12274/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Mairena del Aljarafe; Importe: 475800 EUR; Estado: ADJ",
-   "seen": "2026-12-10T01:13Z"
-  },
-  {
-   "src": "es-place",
    "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062126",
    "date": "2026-12-04",
    "title": "Sistema de préstamo de bicicletas eléctricas en el municipio de Camargo incluido en el Plan de Actuación Integrado de Camargo",
@@ -440,18 +541,49 @@
    "seen": "2026-12-10T01:13Z"
   },
   {
-   "src": "es-place",
-   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21062169",
+   "src": "br-pncp",
+   "id": "br-pncp:24772287000136-1-000223/2026",
    "date": "2026-12-04",
-   "title": "Servicio de prestaciones técnicas y medios humanos para la retransmisión de las carreras de montaña 2027: Transgrancanaria, Magma Bike Maratón, Reventon El Paso, Bluetrail y Transvulcania",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PXeyp%2BIkJkZVq4S9zvaQpQ%3D%3D",
-   "cc": "ESP",
-   "value": 8833355.0,
-   "cur": "EUR",
-   "buyer": "Televisión Pública de Canarias, S.A.",
+   "title": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE BICICLETAS ELÉTRICAS E MOTOCICLETAS.",
+   "url": "https://pncp.gov.br/app/editais/24772287000136/2026/223",
+   "buyer": "MUNICIPIO DE CAMPO NOVO DO PARECIS",
+   "cc": "BRA",
+   "place": "Campo Novo do Parecis, MT",
+   "value": 520066.8,
+   "cur": "BRL",
+   "deadline": "2026-12-21",
    "type": "tender",
-   "text": "Id licitación: TVPC_20S_26; Órgano de Contratación: Televisión Pública de Canarias, S.A.; Importe: 88333.55 EUR; Estado: PUB",
-   "seen": "2026-12-10T01:13Z"
+   "seen": "2026-12-10T23:30Z"
+  },
+  {
+   "src": "br-pncp",
+   "id": "br-pncp:01988914000175-1-000015/2026",
+   "date": "2026-12-04",
+   "title": "O objeto da presente licitação é o registro de preços para futura e eventual aquisição de bens permanentes, compreendendo 34 (trinta e quatro) bicicletas elétricas de pedal assistido, 03 (três) unidades móveis de saúde do tipo veículo van para transporte de equipe e de pacientes, com capacidade míni",
+   "url": "https://pncp.gov.br/app/editais/01988914000175/2026/15",
+   "buyer": "MUNICIPIO DE CORONEL SAPUCAIA",
+   "cc": "BRA",
+   "place": "Coronel Sapucaia, MS",
+   "value": 1359669.5,
+   "cur": "BRL",
+   "deadline": "2026-12-22",
+   "type": "tender",
+   "seen": "2026-12-10T23:30Z"
+  },
+  {
+   "src": "br-pncp",
+   "id": "br-pncp:86051398000100-1-000222/2026",
+   "date": "2026-12-04",
+   "title": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE BICICLETAS INFANTIS, NOS TAMANHOS ARO 16 E 20, DESTINADAS AOS ESTUDANTES DAS ESCOLAS DE EDUCAÇÃO INTEGRAL EM TEMPO INTEGRAL DA REDE MUNICIPAL DE ENSINO, DO 1º AO 5º ANO DO ENSINO FUNDAMENTAL, CONFORME TERMO DE REFERENCIA ANEXO.",
+   "url": "https://pncp.gov.br/app/editais/86051398000100/2026/222",
+   "buyer": "MUNICIPIO DE SAO BENTO DO SUL",
+   "cc": "BRA",
+   "place": "São Bento do Sul, SC",
+   "value": 164143.5,
+   "cur": "BRL",
+   "deadline": "2026-12-18",
+   "type": "tender",
+   "seen": "2026-12-10T23:30Z"
   },
   {
    "src": "uk-fts",
