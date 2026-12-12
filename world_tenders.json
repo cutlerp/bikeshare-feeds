@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-11T23:55Z",
- "since": "2026-11-20",
+ "updatedAt": "2026-12-12T22:43Z",
+ "since": "2026-11-21",
  "sources": {
   "uk-fts": {
    "ok": true,
-   "found": 5,
-   "at": "2026-12-11T23:55Z",
-   "secs": 23
+   "found": 2,
+   "at": "2026-12-12T22:43Z",
+   "secs": 20
   },
   "uk-cf": {
    "ok": true,
@@ -21,12 +21,10 @@
    "secs": 9
   },
   "br-pncp": {
-   "ok": true,
-   "partial": true,
-   "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-11T23:55Z",
-   "found": 4,
-   "secs": 423
+   "ok": false,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "at": "2026-12-12T22:43Z",
+   "found": 2
   },
   "co-secop": {
    "ok": true,
@@ -48,19 +46,17 @@
   },
   "es-place": {
    "ok": true,
-   "partial": true,
-   "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-11T23:55Z",
-   "found": 5,
-   "secs": 443
+   "found": 6,
+   "at": "2026-12-12T22:43Z",
+   "secs": 182
   }
  },
  "state": {
   "br-pncp": {
-   "next_page": 508
+   "next_page": 543
   },
   "es-place": {
-   "done_to": "2026-11-30"
+   "done_to": "2026-12-12"
   }
  },
  "notices": [
@@ -119,6 +115,36 @@
    "type": "tender",
    "text": "Id licitación: 1759/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Corral de Almaguer; Importe: 10710 EUR; Estado: PUB",
    "seen": "2026-12-11T23:55Z"
+  },
+  {
+   "src": "br-pncp",
+   "id": "br-pncp:18677591000100-1-000623/2026",
+   "date": "2026-12-11",
+   "title": "REGISTRO DE PREÇOS PARA A EVENTUAL AQUISIÇÃO DE VEÍCULOS AUTOMOTORES NOVOS, ZERO QUILÔMETRO, EQUIPADOS COM SISTEMA DE PROPULSÃO HÍBRIDO PLUG-IN (PHEV), E AQUISIÇÃO DE BICICLETAS ELÉTRICAS AUTOPROPELIDAS, PARA ATENDER ÀS DIVERSAS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE, DESDE QUE DE ACORDO COM ",
+   "url": "https://pncp.gov.br/app/editais/18677591000100/2026/623",
+   "buyer": "MUNICIPIO DE EXTREMA",
+   "cc": "BRA",
+   "place": "Extrema, MG",
+   "value": 2710895.05,
+   "cur": "BRL",
+   "deadline": "2027-01-14",
+   "type": "tender",
+   "seen": "2026-12-12T22:43Z"
+  },
+  {
+   "src": "br-pncp",
+   "id": "br-pncp:45739083000173-1-001308/2026",
+   "date": "2026-12-11",
+   "title": "Prestação de serviços referente prova de Mountain BIke",
+   "url": "https://pncp.gov.br/app/editais/45739083000173/2026/1308",
+   "buyer": "MUNICIPIO DE ESPIRITO SANTO DO PINHAL",
+   "cc": "BRA",
+   "place": "Espírito Santo do Pinhal, SP",
+   "value": 25450.0,
+   "cur": "BRL",
+   "deadline": "2026-12-16",
+   "type": "tender",
+   "seen": "2026-12-12T22:43Z"
   },
   {
    "src": "es-place",
