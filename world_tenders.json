@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-10T23:30Z",
- "since": "2026-11-19",
+ "updatedAt": "2026-12-11T23:55Z",
+ "since": "2026-11-20",
  "sources": {
   "uk-fts": {
    "ok": true,
-   "found": 4,
-   "at": "2026-12-10T23:30Z",
-   "secs": 30
+   "found": 5,
+   "at": "2026-12-11T23:55Z",
+   "secs": 23
   },
   "uk-cf": {
    "ok": true,
@@ -24,9 +24,9 @@
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-10T23:30Z",
-   "found": 5,
-   "secs": 421
+   "at": "2026-12-11T23:55Z",
+   "found": 4,
+   "secs": 423
   },
   "co-secop": {
    "ok": true,
@@ -50,20 +50,76 @@
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-10T23:30Z",
+   "at": "2026-12-11T23:55Z",
    "found": 5,
-   "secs": 487
+   "secs": 443
   }
  },
  "state": {
   "br-pncp": {
-   "next_page": 427
+   "next_page": 508
   },
   "es-place": {
    "done_to": "2026-11-30"
   }
  },
  "notices": [
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20845887",
+   "date": "2026-12-11",
+   "title": "Suministro de dos motocicletas MAXI SCOOTER para el servicio de la Policía Local y Agentes de Movilidad del Excmo. Ayuntamiento de Cuenca.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cB2O9kaR7v5t5r0ngvMetA%3D%3D",
+   "cc": "ESP",
+   "value": 2479339.0,
+   "cur": "EUR",
+   "buyer": "Junta de Gobierno del Ayuntamiento de Cuenca",
+   "type": "tender",
+   "text": "Id licitación: 87/2026; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Cuenca; Importe: 24793.39 EUR; Estado: ADJ",
+   "seen": "2026-11-29T07:55Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20417484",
+   "date": "2026-12-11",
+   "title": "Obras de carril-bici en la Avda. Albert Einstein para conectar la senda fluvial del Piles, la senda de Peñafrancia y el carril-bici de la Avda. de la Pecuaria por procedimiento abierto simplificado con varios criterios de adjudicación",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ajUg0%2BhLtKWFlFRHfEzEaw%3D%3D",
+   "cc": "ESP",
+   "value": 30668636.0,
+   "cur": "EUR",
+   "buyer": "Alcaldía del Ayuntamiento de Gijón",
+   "type": "tender",
+   "text": "Id licitación: 12059E/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Gijón ; Importe: 306686.36 EUR; Estado: RES",
+   "seen": "2026-11-30T04:34Z"
+  },
+  {
+   "src": "uk-fts",
+   "id": "uk-fts:ocds-h6vhtk-07891b",
+   "date": "2026-12-11",
+   "title": "The People's Network E-bikes - Customer Subscription, Service, Technology and Fleet Management Platform Provider",
+   "url": "https://www.find-tender.service.gov.uk/Notice/117802-2026",
+   "buyer": "South Yorkshire Mayoral Combined Authority",
+   "cc": "GBR",
+   "value": 294000.0,
+   "cur": "GBP",
+   "type": "award",
+   "text": "The opportunity is for a technology and customer service platform supplier to support delivery of SYMCA’s new e-bikes project. The Platform Supplier shall provide and operate a digital platform that supports both the operational delivery of the scheme and the achievement of the wider programme objec",
+   "seen": "2026-12-11T23:55Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098520",
+   "date": "2026-12-11",
+   "title": "servicio de dirección de obra y coordinación de la seguridad y salud de la obra rehabilitación paseo de la ermita_carril bici de corral de almaguer",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=AKXVmbhqNkIzjChw4z%2FXvw%3D%3D",
+   "cc": "ESP",
+   "value": 10710.0,
+   "cur": "EUR",
+   "buyer": "Alcaldía del Ayuntamiento de Corral de Almaguer",
+   "type": "tender",
+   "text": "Id licitación: 1759/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Corral de Almaguer; Importe: 10710 EUR; Estado: PUB",
+   "seen": "2026-12-11T23:55Z"
+  },
   {
    "src": "es-place",
    "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19910565",
@@ -150,6 +206,51 @@
    "seen": "2026-12-10T23:30Z"
   },
   {
+   "src": "br-pncp",
+   "id": "br-pncp:21325226000132-1-000030/2026",
+   "date": "2026-12-10",
+   "title": "Registro de Preços para eventual e futura aquisição de veículos 100% elétricos, veículos híbridos plug-in (PHEV), motocicletas elétricas e bicicletas elétricas, destinados ao atendimento das necessidades dos entes integrantes da Central de Compras Compartilhadas do CONSMEPI- Consórcio Intermunicipal",
+   "url": "https://pncp.gov.br/app/editais/21325226000132/2026/30",
+   "buyer": "CONSORCIO INTERMUNICIPAL MULTISSETORIAL DO MEDIO RIO PIRACICABA",
+   "cc": "BRA",
+   "place": "João Monlevade, MG",
+   "value": 6576274.32,
+   "cur": "BRL",
+   "deadline": "2027-01-04",
+   "type": "tender",
+   "seen": "2026-12-11T23:55Z"
+  },
+  {
+   "src": "br-pncp",
+   "id": "br-pncp:45699626000176-1-000639/2026",
+   "date": "2026-12-10",
+   "title": "AQUISIÇÃO BICICLETAS BMX FREESTYLE",
+   "url": "https://pncp.gov.br/app/editais/45699626000176/2026/639",
+   "buyer": "MUNICIPIO DE CAMPOS DO JORDAO",
+   "cc": "BRA",
+   "place": "Campos do Jordão, SP",
+   "value": 27500.0,
+   "cur": "BRL",
+   "deadline": "2026-12-16",
+   "type": "tender",
+   "seen": "2026-12-11T23:55Z"
+  },
+  {
+   "src": "br-pncp",
+   "id": "br-pncp:75924290000169-1-000042/2026",
+   "date": "2026-12-10",
+   "title": "Aquisição de equipamentos para o bem-estar e a prática de atividade física (bicicletas ergométricas, mini bands, extensores, faixas largas, steps, colchonetes, halteres e caneleiras), destinados à Secretaria Municipal de Assistência Social do Município de Pérola D’Oeste, Estado do Paraná",
+   "url": "https://pncp.gov.br/app/editais/75924290000169/2026/42",
+   "buyer": "MUNICIPIO DE PEROLA D'OESTE",
+   "cc": "BRA",
+   "place": "Pérola d'Oeste, PR",
+   "value": 15043.6,
+   "cur": "BRL",
+   "deadline": "2026-12-17",
+   "type": "tender",
+   "seen": "2026-12-11T23:55Z"
+  },
+  {
    "src": "uk-fts",
    "id": "uk-fts:ocds-h6vhtk-0648ff",
    "date": "2026-12-09",
@@ -222,6 +323,21 @@
    "type": "tender",
    "text": "Fahrradleasing für Mitarbeitende",
    "seen": "2026-12-10T01:13Z"
+  },
+  {
+   "src": "br-pncp",
+   "id": "br-pncp:45370707000128-1-000160/2026",
+   "date": "2026-12-09",
+   "title": "Aquisição de 04 (quatro) scooters elétricas, destinadas a premiações na campanha denominada “Natal Premiado 2026”.",
+   "url": "https://pncp.gov.br/app/editais/45370707000128/2026/160",
+   "buyer": "MUNICIPIO DE PITANGUEIRAS",
+   "cc": "BRA",
+   "place": "Pitangueiras, SP",
+   "value": 24000.0,
+   "cur": "BRL",
+   "deadline": "2026-12-17",
+   "type": "tender",
+   "seen": "2026-12-11T23:55Z"
   },
   {
    "src": "de-doe",
@@ -395,20 +511,6 @@
    "type": "tender",
    "place": "974",
    "seen": "2026-12-07T13:47Z"
-  },
-  {
-   "src": "es-place",
-   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20845887",
-   "date": "2026-12-04",
-   "title": "Suministro de dos motocicletas MAXI SCOOTER para el servicio de la Policía Local y Agentes de Movilidad del Excmo. Ayuntamiento de Cuenca.",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cB2O9kaR7v5t5r0ngvMetA%3D%3D",
-   "cc": "ESP",
-   "value": 2479339.0,
-   "cur": "EUR",
-   "buyer": "Junta de Gobierno del Ayuntamiento de Cuenca",
-   "type": "tender",
-   "text": "Id licitación: 87/2026; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Cuenca; Importe: 24793.39 EUR; Estado: EV",
-   "seen": "2026-11-29T07:55Z"
   },
   {
    "src": "es-place",
@@ -1222,20 +1324,6 @@
    "type": "tender",
    "text": "Id licitación: 22508/2025; Órgano de Contratación: Alcaldia del Ayuntamiento de San Javier; Importe: 152320 EUR; Estado: RES",
    "seen": "2026-11-17T11:37Z"
-  },
-  {
-   "src": "es-place",
-   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20417484",
-   "date": "2026-11-26",
-   "title": "Obras de carril-bici en la Avda. Albert Einstein para conectar la senda fluvial del Piles, la senda de Peñafrancia y el carril-bici de la Avda. de la Pecuaria por procedimiento abierto simplificado con varios criterios de adjudicación",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ajUg0%2BhLtKWFlFRHfEzEaw%3D%3D",
-   "cc": "ESP",
-   "value": 30668636.0,
-   "cur": "EUR",
-   "buyer": "Alcaldía del Ayuntamiento de Gijón",
-   "type": "tender",
-   "text": "Id licitación: 12059E/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Gijón ; Importe: 306686.36 EUR; Estado: ADJ",
-   "seen": "2026-11-30T04:34Z"
   },
   {
    "src": "es-place",
