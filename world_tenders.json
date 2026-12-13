@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-12T22:43Z",
- "since": "2026-11-21",
+ "updatedAt": "2026-12-13T22:15Z",
+ "since": "2026-11-22",
  "sources": {
   "uk-fts": {
    "ok": true,
-   "found": 2,
-   "at": "2026-12-12T22:43Z",
-   "secs": 20
+   "found": 1,
+   "at": "2026-12-13T22:15Z",
+   "secs": 11
   },
   "uk-cf": {
    "ok": true,
@@ -23,8 +23,8 @@
   "br-pncp": {
    "ok": false,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "at": "2026-12-12T22:43Z",
-   "found": 2
+   "at": "2026-12-13T22:15Z",
+   "found": 0
   },
   "co-secop": {
    "ok": true,
@@ -46,9 +46,9 @@
   },
   "es-place": {
    "ok": true,
-   "found": 6,
-   "at": "2026-12-12T22:43Z",
-   "secs": 182
+   "found": 1,
+   "at": "2026-12-13T22:15Z",
+   "secs": 34
   }
  },
  "state": {
@@ -56,10 +56,24 @@
    "next_page": 543
   },
   "es-place": {
-   "done_to": "2026-12-12"
+   "done_to": "2026-12-13"
   }
  },
  "notices": [
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19786707",
+   "date": "2026-12-13",
+   "title": "Contratación mixta de servicios y suministro consistente en la gestión y mantenimiento del sistema municipal de bicicleta pública y el suministro, en régimen de renting, de bicicletas eléctricas e infraestructuras asociadas en el municipio de Mislata.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6NAiFibUASc%2FbjW6njtWLw%3D%3D",
+   "cc": "ESP",
+   "value": 71894702.0,
+   "cur": "EUR",
+   "buyer": "Alcaldía del Ayuntamiento de Mislata",
+   "type": "tender",
+   "text": "Id licitación: 26-SE-11; Órgano de Contratación: Alcaldía del Ayuntamiento de Mislata; Importe: 718947.02 EUR; Estado: RES",
+   "seen": "2026-12-13T22:15Z"
+  },
   {
    "src": "es-place",
    "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20845887",
