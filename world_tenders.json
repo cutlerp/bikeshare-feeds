@@ -1,54 +1,54 @@
 {
- "updatedAt": "2026-12-16T17:34Z",
+ "updatedAt": "2026-12-16T20:09Z",
  "since": "2026-11-25",
  "sources": {
   "uk-fts": {
    "ok": true,
    "found": 4,
-   "at": "2026-12-16T17:34Z",
-   "secs": 23
+   "at": "2026-12-16T20:09Z",
+   "secs": 24
   },
   "uk-cf": {
    "ok": true,
    "found": 1,
-   "at": "2026-12-14T19:36Z",
-   "secs": 27
+   "at": "2026-12-16T20:09Z",
+   "secs": 26
   },
   "ca-seao": {
    "ok": true,
    "found": 6,
-   "at": "2026-12-14T19:36Z",
-   "secs": 7
+   "at": "2026-12-16T20:09Z",
+   "secs": 8
   },
   "br-pncp": {
    "ok": false,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "at": "2026-12-16T17:34Z",
+   "at": "2026-12-16T20:09Z",
    "found": 0
   },
   "co-secop": {
    "ok": true,
-   "found": 4,
-   "at": "2026-12-14T19:36Z",
-   "secs": 8
+   "found": 3,
+   "at": "2026-12-16T20:09Z",
+   "secs": 14
   },
   "fr-boamp": {
    "ok": true,
    "found": 11,
-   "at": "2026-12-14T19:36Z",
-   "secs": 11
+   "at": "2026-12-16T20:09Z",
+   "secs": 12
   },
   "de-doe": {
    "ok": true,
-   "found": 29,
-   "at": "2026-12-14T19:36Z",
-   "secs": 15
+   "found": 23,
+   "at": "2026-12-16T20:09Z",
+   "secs": 14
   },
   "es-place": {
    "ok": true,
    "found": 6,
-   "at": "2026-12-16T17:34Z",
-   "secs": 419
+   "at": "2026-12-16T20:09Z",
+   "secs": 100
   }
  },
  "state": {
@@ -3004,6 +3004,48 @@
    "type": "Aprobado",
    "text": "PRESTAR LOS SERVICIOS DE APOYO A LA GESTION PARA REALIZAR EL CONTROL, RETROALIMENTACION, ALISTAMIENTO, DIAGNOSTICO Y MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE LAS BICICLETAS INSTITUCIONALES DEL IDRD Y DE LOS USUARIOS DE LOS PROGRAMAS BICI; COMO TAMBIEN LA ENSENANZA Y EL APOYO EN LOS DIFERENTES EVENTO",
    "seen": "2026-11-25T11:43Z"
+  },
+  {
+   "src": "co-secop",
+   "id": "co-secop:CO1.REQ.10162759",
+   "title": "MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE LAS BICICLETAS ASIGNADAS A LOS GESTORES DE CONVIVENCIA PARA EL DESARROLLO DE SUS ACTIVIDADES EN LA SECRETARÍA DE SEGURIDAD Y CONVIVENCIA DEL MUNICIPIO DE MOSQU",
+   "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+   "buyer": "CUNDINAMARCA-ALCALDIA MUNICIPIO MOSQUERA",
+   "cc": "COL",
+   "place": "Mosquera, Cundinamarca",
+   "value": 10000000.0,
+   "cur": "COP",
+   "type": "Cancelado",
+   "text": "MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE LAS BICICLETAS ASIGNADAS A LOS GESTORES DE CONVIVENCIA PARA EL DESARROLLO DE SUS ACTIVIDADES EN LA SECRETARÍA DE SEGURIDAD Y CONVIVENCIA DEL MUNICIPIO DE MOSQUERA",
+   "seen": "2026-12-16T20:09Z"
+  },
+  {
+   "src": "co-secop",
+   "id": "co-secop:CO1.REQ.1295990",
+   "title": "Prestar servicios de apoyo a la Secretaría Distrital de Movilidad en el acompañamiento en bicicleta en el desarrollo de acciones de promoción del uso adecuado de la infraestructura vial; actividades d",
+   "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+   "buyer": "SECRETARÍA DISTRITAL DE MOVILIDAD",
+   "cc": "COL",
+   "place": "Bogotá, Distrito Capital de Bogotá",
+   "value": 13776000.0,
+   "cur": "COP",
+   "type": "Cancelado",
+   "text": "Prestar servicios de apoyo a la Secretaría Distrital de Movilidad en el acompañamiento en bicicleta en el desarrollo de acciones de promoción del uso adecuado de la infraestructura vial, actividades de monitoreo, control, cumplimiento de normas de tránsito y situaciones queafectan la movilidad, así",
+   "seen": "2026-12-16T20:09Z"
+  },
+  {
+   "src": "co-secop",
+   "id": "co-secop:CO1.REQ.8232627",
+   "title": "PRESTAR LOS SERVICIOS DE APOYO A LA GESTIÓN PARA PROMOVER EL ADECUADO USO DE LA BICICLETA A TRAVES DE LA ENSENANZA EL AFIANZAMIENTO DE HABILIDADES Y EL DESARROLLO DE EVENTOS REALIZADOS POR EL IDRD",
+   "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+   "buyer": "IDRD - ENTIDAD OFICIAL.",
+   "cc": "COL",
+   "place": "Bogotá, Distrito Capital de Bogotá",
+   "value": 30220000.0,
+   "cur": "COP",
+   "type": "Cancelado",
+   "text": "PRESTAR LOS SERVICIOS DE APOYO A LA GESTIÓN PARA PROMOVER EL ADECUADO USO DE LA BICICLETA A TRAVES DE LA ENSENANZA EL AFIANZAMIENTO DE HABILIDADES Y EL DESARROLLO DE EVENTOS REALIZADOS POR EL IDRD A TRAVES DE LOS PROGRAMAS BICICLETA.",
+   "seen": "2026-12-16T20:09Z"
   }
  ]
 }
