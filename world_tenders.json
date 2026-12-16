@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-15T02:41Z",
- "since": "2026-11-24",
+ "updatedAt": "2026-12-16T02:39Z",
+ "since": "2026-11-25",
  "sources": {
   "uk-fts": {
    "ok": true,
-   "found": 0,
-   "at": "2026-12-15T02:41Z",
-   "secs": 10
+   "found": 2,
+   "at": "2026-12-16T02:39Z",
+   "secs": 16
   },
   "uk-cf": {
    "ok": true,
@@ -23,7 +23,7 @@
   "br-pncp": {
    "ok": false,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "at": "2026-12-15T02:41Z",
+   "at": "2026-12-16T02:39Z",
    "found": 0
   },
   "co-secop": {
@@ -47,8 +47,8 @@
   "es-place": {
    "ok": true,
    "found": 6,
-   "at": "2026-12-15T02:41Z",
-   "secs": 107
+   "at": "2026-12-16T02:39Z",
+   "secs": 98
   }
  },
  "state": {
@@ -60,6 +60,32 @@
   }
  },
  "notices": [
+  {
+   "src": "uk-fts",
+   "id": "uk-fts:ocds-h6vhtk-06de52",
+   "date": "2026-12-15",
+   "title": "Intensive Schools Engagement",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118743-2026",
+   "buyer": "Plymouth City Council",
+   "cc": "GBR",
+   "value": 230150.01,
+   "cur": "GBP",
+   "type": "award",
+   "text": "The Authority is seeking suitably qualified and experienced Suppliers to tender for the re-procurement of its Intensive Schools Engagement Programme. Objectives The overall aim of the programme is to increase the number of young people travelling to school actively and/or sustainably with a particul",
+   "seen": "2026-12-16T02:39Z"
+  },
+  {
+   "src": "uk-fts",
+   "id": "uk-fts:ocds-h6vhtk-06ed77",
+   "date": "2026-12-15",
+   "title": "Shopmobility",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118443-2026",
+   "buyer": "Sandwell Metropolitan Borough Council",
+   "cc": "GBR",
+   "type": "award",
+   "text": "Shopmobility SMBC 150526 BRIEF DESCRIPTION - Sandwell Council is looking for a provider to include the following, or detail who will be able to provide: ● The Shopmobility Service operates 4 days per week from 08:30 -15:00. The service provides access to electric mobility scooter for use within the",
+   "seen": "2026-12-16T02:39Z"
+  },
   {
    "src": "es-place",
    "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20845887",
