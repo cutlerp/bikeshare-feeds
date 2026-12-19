@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-18T13:21Z",
- "since": "2026-11-27",
+ "updatedAt": "2026-12-19T12:45Z",
+ "since": "2026-11-28",
  "sources": {
   "uk-fts": {
    "ok": true,
-   "found": 8,
-   "at": "2026-12-18T13:21Z",
-   "secs": 26
+   "found": 7,
+   "at": "2026-12-19T12:45Z",
+   "secs": 23
   },
   "uk-cf": {
    "ok": true,
@@ -22,8 +22,8 @@
   },
   "br-pncp": {
    "ok": false,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "at": "2026-12-18T13:21Z",
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1081)>",
+   "at": "2026-12-19T12:45Z",
    "found": 0
   },
   "co-secop": {
@@ -46,11 +46,9 @@
   },
   "es-place": {
    "ok": true,
-   "partial": true,
-   "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-18T13:21Z",
-   "found": 2,
-   "secs": 480
+   "found": 6,
+   "at": "2026-12-19T12:45Z",
+   "secs": 342
   }
  },
  "state": {
