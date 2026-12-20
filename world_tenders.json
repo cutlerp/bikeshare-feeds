@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-19T12:45Z",
- "since": "2026-11-28",
+ "updatedAt": "2026-12-20T12:51Z",
+ "since": "2026-11-29",
  "sources": {
   "uk-fts": {
    "ok": true,
-   "found": 7,
-   "at": "2026-12-19T12:45Z",
-   "secs": 23
+   "found": 4,
+   "at": "2026-12-20T12:51Z",
+   "secs": 12
   },
   "uk-cf": {
    "ok": true,
@@ -23,7 +23,7 @@
   "br-pncp": {
    "ok": false,
    "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'pncp.gov.br'. (_ssl.c:1081)>",
-   "at": "2026-12-19T12:45Z",
+   "at": "2026-12-20T12:51Z",
    "found": 0
   },
   "co-secop": {
@@ -47,8 +47,8 @@
   "es-place": {
    "ok": true,
    "found": 6,
-   "at": "2026-12-19T12:45Z",
-   "secs": 342
+   "at": "2026-12-20T12:51Z",
+   "secs": 324
   }
  },
  "state": {
