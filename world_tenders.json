@@ -1,56 +1,56 @@
 {
- "updatedAt": "2026-12-23T14:19Z",
+ "updatedAt": "2026-12-23T17:43Z",
  "since": "2026-12-02",
  "sources": {
   "uk-fts": {
    "ok": true,
    "found": 1,
-   "at": "2026-12-23T14:19Z",
-   "secs": 30
+   "at": "2026-12-23T17:43Z",
+   "secs": 34
   },
   "uk-cf": {
    "ok": true,
    "found": 1,
-   "at": "2026-12-21T10:52Z",
-   "secs": 27
+   "at": "2026-12-23T17:43Z",
+   "secs": 31
   },
   "ca-seao": {
    "ok": true,
-   "found": 5,
-   "at": "2026-12-21T10:52Z",
-   "secs": 6
+   "found": 3,
+   "at": "2026-12-23T17:43Z",
+   "secs": 8
   },
   "br-pncp": {
    "ok": false,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "at": "2026-12-23T14:19Z",
+   "error": "URLError: <urlopen error timed out>",
+   "at": "2026-12-23T17:43Z",
    "found": 0
   },
   "co-secop": {
    "ok": true,
    "found": 4,
-   "at": "2026-12-21T10:52Z",
-   "secs": 6
+   "at": "2026-12-23T17:43Z",
+   "secs": 9
   },
   "fr-boamp": {
    "ok": true,
-   "found": 12,
-   "at": "2026-12-21T10:52Z",
-   "secs": 13
+   "found": 11,
+   "at": "2026-12-23T17:43Z",
+   "secs": 16
   },
   "de-doe": {
    "ok": true,
-   "found": 25,
-   "at": "2026-12-21T10:52Z",
-   "secs": 15
+   "found": 32,
+   "at": "2026-12-23T17:43Z",
+   "secs": 19
   },
   "es-place": {
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-23T14:19Z",
+   "at": "2026-12-23T17:43Z",
    "found": 3,
-   "secs": 635
+   "secs": 511
   }
  },
  "state": {
@@ -76,6 +76,95 @@
    "type": "tender",
    "text": "The Fleet Operator shall provide mobilisation and operational fleet management services in support of The People's Network E-bike Scheme. The services shall be delivered through two phases, Mobilisation Phase South Yorkshire (Barnsley, Doncaster, Rotherham & Sheffield and Operational Phase (Sheffiel",
    "seen": "2026-12-10T23:30Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-32e3b1ca-1d43-47f0-8e6d-70651cb1fb55",
+   "date": "2026-12-22",
+   "title": "Neuorganisation und Revitalisierung des Standortes AOK- Darmstadt \"Rückbau, Entkernung, Schadstoffsanierung\"",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=a24f44ec-0670-4251-8dd1-7e489e484b41",
+   "buyer": "AOK - Die Gesundheitskasse in Hessen",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Die AOK Hessen plant die Sanierung und Neuordnung des bestehenden Verwaltungsstandortes in der Neckarstraße 9, 64283 Darmstadt. Ziel der Maßnahme ist die Anpassung des Standortes an moderne und flexible Arbeitsstrukturen sowie die umfassende bauliche und energetische Ertüchtigung des bestehenden Geb",
+   "seen": "2026-11-27T13:45Z"
+  },
+  {
+   "src": "uk-cf",
+   "id": "uk-cf:dab0227b-0ca1-48e5-83ba-38cee7fbe7b6",
+   "date": "2026-12-22",
+   "title": "Cycle Hire Contact Handling Services",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/dab0227b-0ca1-48e5-83ba-38cee7fbe7b6",
+   "buyer": "TRANSPORT FOR LONDON",
+   "cc": "GBR",
+   "value": 1914461.0,
+   "cur": "GBP",
+   "deadline": "2026-01-27",
+   "type": "award",
+   "text": "This is a Call-Off contract awarded to Hinduja Global Solutions Limited following a Call-Off competition through the TfL 95743 Contact Centre Service Framework Lot B - Contact Handling for TfL&#039;s Cycle Hire scheme.",
+   "seen": "2026-12-23T17:43Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-536a82c3-c03c-4d0e-98c2-6ec7ecf8c245",
+   "date": "2026-12-22",
+   "title": "Dienstradleasing-Leistungen für die Mitarbeitenden der Stadt Lahr",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=de00f6a1-0c21-4c24-8b00-22f6d3270141",
+   "buyer": "Stadt Lahr",
+   "cc": "DEU",
+   "value": 97786.44,
+   "cur": "EUR",
+   "type": "award",
+   "text": "Die Stadt Lahr mit ihren Eigenbetrieben Bau- und Gartenbetrieb Lahr (BGL) dem Spital-Wohnen und Pflege sowie dem Abwasserzweckverband Raumschaft Lahr möchte seinen Beschäftigten einen Anreiz geben, ihr Mobilitätsverhalten klimafreundlicher zu gestalten. Regelmäßiges Radfahren trägt dazu maßgeblich b",
+   "seen": "2026-12-23T17:43Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-945ddcdc-f6ad-4d0b-a57f-9dc78e2272a3",
+   "date": "2026-12-22",
+   "title": "Regional-Stadtbahn Neckar-Alb Projektgesellschaft mbH - Europaweite Vergabe von Bauleistungen für das Projekt Tübingen Güterbahnhof - Tiefbau- und Oberflächenarbeiten im Offenen Verfahren",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=5b52c89d-edc2-44fc-95bf-a1192b838c8e",
+   "buyer": "Regional-Stadtbahn Neckar-Alb Projektgesellschaft mbH",
+   "cc": "DEU",
+   "type": "award",
+   "text": "Im Zuge des Projekts Regional-Stadtbahn Neckar-Alb Modul 1 wurde am künftigen Halte-punkt Tübingen Güterbahnhof vorab der Rohbau einer neuen Geh- und Radwegunterführung hergestellt. Die Unterführung kreuzt die Gleise im Norden an der Schaffhausenstraße im Kreuzungsbereich Brückenstraße und im Süden",
+   "seen": "2026-12-23T17:43Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-f241a06c-6985-4f57-ab2e-2429ee2132d9",
+   "date": "2026-12-22",
+   "title": "Regional-Stadtbahn Neckar-Alb Projektgesellschaft mbH - Europaweite Vergabe von Bauleistungen für das Projekt Tübingen Güterbahnhof - Elektrotechnik und Beleuchtungsanlagen im Offenen Verfahren",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=9eda4e4b-44f2-46be-8da3-e07da5a0fec1",
+   "buyer": "Regional-Stadtbahn Neckar-Alb Projektgesellschaft mbH",
+   "cc": "DEU",
+   "type": "award",
+   "text": "Im Zuge des Projekts Regional-Stadtbahn Neckar-Alb Modul 1 wurde am künftigen Haltepunkt Tübingen Güterbahnhof vorab der Rohbau einer neuen Geh- und Radwegunterführung hergestellt. Die Unterführung kreuzt die Gleise im Norden an der Schaffhausenstraße im Kreuzungsbereich Brückenstraße und im Süden a",
+   "seen": "2026-12-23T17:43Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-5530850b-3a62-4a88-b5d8-a5db11cd89bf",
+   "date": "2026-12-22",
+   "title": "Regional-Stadtbahn Neckar-Alb Projektgesellschaft mbH - Europaweite Vergabe von Bauleistungen für das Projekt Tübingen Güterbahnhof -Stahlbau/Geländer im Offenen Verfahren",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=f5ea3c75-79a1-4ff9-adf5-92486f822c26",
+   "buyer": "Regional-Stadtbahn Neckar-Alb Projektgesellschaft mbH",
+   "cc": "DEU",
+   "type": "award",
+   "text": "Im Zuge des Projekts Regional-Stadtbahn Neckar-Alb Modul 1 wurde am künftigen Haltepunkt Tübingen Güterbahnhof vorab der Rohbau einer neuen Geh- und Radwegunterführung hergestellt. Die Unterführung kreuzt die Gleise im Norden an der Schaffhausenstraße im Kreuzungsbereich Brückenstraße und im Süden a",
+   "seen": "2026-12-23T17:43Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-e683a959-562f-4d92-831f-30760cf8d0a4",
+   "date": "2026-12-22",
+   "title": "Gebäudehüllensanierung, Roonstr. 15, 56068 Koblenz, Landschaftsbauarbeiten",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=ce38b48b-05e4-4910-a9aa-76b97f307330",
+   "buyer": "Bundesanstalt für Immobilienaufgaben",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Die Wirtschaftseinheit WE 131286 befindet sich im Besitz der Bundesanstalt für Immobilienaufgaben (BImA) und besteht aus einem Mehrfamilienhaus mit 17 WE, KG-4 OG, Roonstr. 15 56068 Koblenz, Flurstück-Nr. 1351/12 und 1352, Gebäudebaujahr 1958, Wände gemauert, Dachkonstuktion Satteldach L-förmiger re",
+   "seen": "2026-12-23T17:43Z"
   },
   {
    "src": "es-place",
@@ -118,6 +207,18 @@
    "type": "tender",
    "text": "Id licitación: 728/2026; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Ceutí; Importe: 58179.19 EUR; Estado: PUB",
    "seen": "2026-12-23T14:19Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-b5b84a32-955e-4144-a6ea-dfaee16e7df1",
+   "date": "2026-12-21",
+   "title": "Interimsunterbringung des Hochschulbetriebs der Hochschule für Musik und Theater München (HMTM) – insbesondere Flächen für Unterrichts-, Übe-/Probe- sowie Veranstaltungsräume, Studio- und Medienflächen sowie Büroflächen",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=b5b84a32-955e-4144-a6ea-dfaee16e7df1",
+   "buyer": "Freistaat Bayern, vertreten durch den Staatsbetrieb Immobilien Freistaat Bayern",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Der Freistaat Bayern, vertreten durch die Immobilien Freistaat Bayern, sucht für die Hochschule für Musik und Theater München (HMTM) zur Interimsunterbringung des Hochschulbetriebs insbesondere Flächen für Unterrichts-, Übe-/Probe- sowie Veranstaltungsräume, Studio- und Medienflächen sowie Bürofläch",
+   "seen": "2026-12-23T17:43Z"
   },
   {
    "src": "de-doe",
@@ -1395,18 +1496,6 @@
    "type": "tender",
    "text": "Id licitación: 2026/SSV/001089; Órgano de Contratación: Órganos Directivos del Ayuntamiento de Sevilla; Importe: 2964.37 EUR; Estado: ADJ",
    "seen": "2026-12-09T21:42Z"
-  },
-  {
-   "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-32e3b1ca-1d43-47f0-8e6d-70651cb1fb55",
-   "date": "2026-12-04",
-   "title": "Neuorganisation und Revitalisierung des Standortes AOK- Darmstadt \"Rückbau, Entkernung, Schadstoffsanierung\"",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=91a87042-7d6d-42dd-9fe7-137bcd115fc3",
-   "buyer": "AOK - Die Gesundheitskasse in Hessen",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Die AOK Hessen plant die Sanierung und Neuordnung des bestehenden Verwaltungsstandortes in der Neckarstraße 9, 64283 Darmstadt. Ziel der Maßnahme ist die Anpassung des Standortes an moderne und flexible Arbeitsstrukturen sowie die umfassende bauliche und energetische Ertüchtigung des bestehenden Geb",
-   "seen": "2026-11-27T13:45Z"
   },
   {
    "src": "de-doe",
