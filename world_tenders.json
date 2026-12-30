@@ -1,55 +1,55 @@
 {
- "updatedAt": "2026-12-30T14:42Z",
+ "updatedAt": "2026-12-30T18:13Z",
  "since": "2026-12-09",
  "sources": {
   "uk-fts": {
    "ok": true,
    "found": 0,
-   "at": "2026-12-30T14:42Z",
-   "secs": 4
+   "at": "2026-12-30T18:13Z",
+   "secs": 5
   },
   "uk-cf": {
    "ok": true,
    "found": 1,
-   "at": "2026-12-28T11:49Z",
-   "secs": 28
+   "at": "2026-12-30T18:13Z",
+   "secs": 29
   },
   "ca-seao": {
    "ok": true,
    "found": 2,
-   "at": "2026-12-28T11:49Z",
-   "secs": 7
+   "at": "2026-12-30T18:13Z",
+   "secs": 8
   },
   "br-pncp": {
    "ok": false,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "at": "2026-12-30T14:42Z",
+   "at": "2026-12-30T18:13Z",
    "found": 0
   },
   "co-secop": {
    "ok": true,
    "found": 5,
-   "at": "2026-12-28T11:49Z",
-   "secs": 8
+   "at": "2026-12-30T18:13Z",
+   "secs": 9
   },
   "fr-boamp": {
    "ok": true,
    "found": 10,
-   "at": "2026-12-28T11:49Z",
+   "at": "2026-12-30T18:13Z",
    "secs": 14
   },
   "de-doe": {
    "ok": true,
-   "found": 28,
-   "at": "2026-12-28T11:49Z",
-   "secs": 14
+   "found": 22,
+   "at": "2026-12-30T18:13Z",
+   "secs": 16
   },
   "es-place": {
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-30T14:42Z",
-   "found": 3,
+   "at": "2026-12-30T18:13Z",
+   "found": 4,
    "secs": 437
   }
  },
@@ -103,6 +103,30 @@
    "type": "tender",
    "text": "Id licitación: 23319/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Mairena del Aljarafe; Importe: 39500 EUR; Estado: PUB",
    "seen": "2026-12-30T14:42Z"
+  },
+  {
+   "src": "fr-boamp",
+   "id": "fr-boamp:26-125371",
+   "date": "2026-12-29",
+   "title": "Réaménagement d'un local en Maison du vélo au 4 rue de la Cloche d'Or sur la commune de Perpignan - Relance n°1 des lots n°3 et 5 issus du marché n°2025074",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125371",
+   "buyer": "Perpignan Méditerranée Métropole Communauté Urbaine",
+   "cc": "FRA",
+   "type": "tender",
+   "place": "66",
+   "seen": "2026-12-30T18:13Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-21398e5e-a8e2-4757-8402-b666f647f8ba",
+   "date": "2026-12-29",
+   "title": "Rahmenvertrag Fahrrad-Leasing",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=cb1ed5a9-14a6-4b5f-92f1-7c23d6c00f20",
+   "buyer": "Bezirk Niederbayern",
+   "cc": "DEU",
+   "type": "award",
+   "text": "Rahmenvereinbarung über ein Fahrrad-Leasing für Mitarbeitende des Bezirks Niederbayern vom 01.10.2026 bis 30.06.2029",
+   "seen": "2026-12-30T18:13Z"
   },
   {
    "src": "es-place",
