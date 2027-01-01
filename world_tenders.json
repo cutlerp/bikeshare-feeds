@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-31T14:54Z",
- "since": "2026-12-10",
+ "updatedAt": "2027-01-01T15:22Z",
+ "since": "2026-12-11",
  "sources": {
   "uk-fts": {
    "ok": true,
    "found": 0,
-   "at": "2026-12-31T14:54Z",
-   "secs": 5
+   "at": "2027-01-01T15:22Z",
+   "secs": 4
   },
   "uk-cf": {
    "ok": true,
@@ -23,7 +23,7 @@
   "br-pncp": {
    "ok": false,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "at": "2026-12-31T14:54Z",
+   "at": "2027-01-01T15:22Z",
    "found": 0
   },
   "co-secop": {
@@ -46,9 +46,9 @@
   },
   "es-place": {
    "ok": true,
-   "found": 5,
-   "at": "2026-12-31T14:54Z",
-   "secs": 356
+   "found": 2,
+   "at": "2027-01-01T15:22Z",
+   "secs": 78
   }
  },
  "state": {
@@ -56,7 +56,7 @@
    "next_page": 543
   },
   "es-place": {
-   "done_to": "2026-12-30"
+   "done_to": "2026-12-31"
   }
  },
  "notices": [
