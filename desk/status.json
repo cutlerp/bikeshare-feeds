@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-02T06:30Z",
+ "updatedAt": "2027-01-02T11:36Z",
  "sources": {
   "wikipedia-en-list-of-bicycle-sharing-systems": {
    "ok": true,
-   "chars": 399404,
-   "revid": 1388475958
+   "chars": 399725,
+   "revid": 1393103460
   },
   "wikidata": {
    "ok": false,
@@ -28,14 +28,14 @@
    null
   ],
   [
-   "Q28410441",
-   "Bicycle-sharing systems in Tainan",
-   null
-  ],
-  [
    "Q113158497",
    "Bicycle-sharing systems in Hsinchu County",
    "Bicycle-sharing systems in North Taiwan"
+  ],
+  [
+   "Q28410441",
+   "Bicycle-sharing systems in Tainan",
+   null
   ],
   [
    "Q1358919",
